@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My doctor's appointment</title>
+    </head>
+    <body>
+        <h1>🏥My doctor's appointment</h1>
+        <p>Fill in the form to book your appointment</p>
+        <hr>
+        <form>
+            <fieldset>
+                <legend>Personal details</legend>
+                <label>Your Name</label><br>
+                <input type="text" id="name" placeholder="Enter your full name"><br><br>
+
+                <label>Patient id</label><br>
+                <input type="password" id="pid" placeholder="Your secret id"><br><br>
+
+                <label>Date of birth</label><br>
+                <input type="date" id="dob"><br>
+
+            </fieldset>
+
+            <br>
+            <fieldset>
+             <legend>Your visit</legend>   
+            <label>Choose your doctor</label>
+             <select id="doctor">
+                <option value="">-- Select a doctor --</option>
+                <option value="Dr.Ray">Dr.Ray — General</option>
+                <option value="Dr.Mike">Dr.Mike — Teeth</option>
+                <option value="Dr.Lee">Dr.Ray — ENT</option>
+             </select><br><br>
+
+             <label>Why are you visiting</label><br>
+             <input type="radio" name="reason" value="fever">Fever<br>
+             <input type="radio" name="reason" value="cold">Cold<br>
+             <input type="radio" name="reason" value="Checkup">Checkup<br>
+             <input type="radio" name="reason" value="Tooth">Tooth pain<br><br>
+             
+             <label >Any notes for the doctor</label><br>
+             <textarea id="notes" rows="3" cols="35" placeholder="e.g. I have had a sore throat for 2 days."></textarea><br>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Preffered visit day</legend>
+                <input type="checkbox" value="mon">Monday <br>
+                <input type="checkbox" value="tue">Tuesday <br>
+                <input type="checkbox" value="wed">Wednesday <br>
+
+            </fieldset>
+
+            <br>
+
+            <input type="submit" value="book my appointment">
+
+
+        </form>
+    </body>
+</html>
