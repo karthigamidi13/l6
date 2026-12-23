@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Donation Form</title>
+</head>
+
+<body>
+
+    <h1>Book Donation Form</h1>
+
+    <p>Class 7B is collecting books for the school library.
+    Please fill out the form to donate a book.</p>
+
+    <form>
+
+        <!-- Part 1: Donor Information -->
+
+        <fieldset>
+            <legend>Donor Information</legend>
+
+            <label>Donor Name:</label>
+            <input type="text" placeholder="Enter your name" required>
+            <br><br>
+
+            <label>Donor ID:</label>
+            <input type="text" placeholder="Enter your ID" required>
+            <br><br>
+
+            <label>Password:</label>
+            <input type="password" placeholder="Enter password" required>
+            <br><br>
+
+            <label>Donation Date:</label>
+            <input type="date" required>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Part 2: Book Information -->
+
+        <fieldset>
+            <legend>Book Information</legend>
+
+            <label>Book Category:</label>
+
+            <select>
+                <option>Fiction</option>
+                <option>Non-Fiction</option>
+                <option>Science</option>
+                <option>Mathematics</option>
+                <option>History</option>
+                <option>Comics</option>
+                <option>Story Books</option>
+            </select>
+
+            <br><br>
+
+            <label>Book Condition:</label>
+
+            <br><br>
+
+            <input type="radio" name="condition" value="New">
+            New
+
+            <input type="radio" name="condition" value="Good">
+            Good
+
+            <input type="radio" name="condition" value="Used">
+            Used
+
+        </fieldset>
+
+        <br>
+
+        <!-- Part 3: Book Title and Notes -->
+
+        <fieldset>
+            <legend>Book Title and Notes</legend>
+
+            <textarea rows="5" cols="40"
+            placeholder="Enter the book title or notes"></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Part 4: Drop-off Days -->
+
+        <fieldset>
+            <legend>Drop-off Days</legend>
+
+            <p>Select your available days:</p>
+
+            <input type="checkbox" value="Monday"> Monday
+            <br>
+
+            <input type="checkbox" value="Tuesday"> Tuesday
+            <br>
+
+            <input type="checkbox" value="Wednesday"> Wednesday
+            <br>
+
+            <input type="checkbox" value="Thursday"> Thursday
+            <br>
+
+            <input type="checkbox" value="Friday"> Friday
+
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Donate">
+
+    </form>
+
+</body>
+</html>
